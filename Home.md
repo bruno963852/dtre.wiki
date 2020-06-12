@@ -24,3 +24,4 @@ To invoke a bot command, just use one of the prefixes bellow:
 * !r.
 * ?r.
 
+Go to the [Commands](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D) page for mor info.

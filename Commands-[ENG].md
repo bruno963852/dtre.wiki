@@ -46,42 +46,42 @@ Examples:
     
 ![default_map](https://raw.githubusercontent.com/bruno963852/dtre/master/src/image/files/default_dungeon.png)
     
-* **save**
-<br>
+### save
 **aliases:** s
-<br>
-**parameters:** none
-<br>
-	**description:**
-	Saves the scenario in json form to be loaded later
-	<br>
-	Examples:  
-    ```
-    ?r.s
-    ?r.save
-    ```
-    **response:** The json of the scenario
-    <br>
-    Ex: 
-    ```json
-    {"name": "teste", "map": {"image_url": null, "offset": [0, 0], "square_size": 64}, "characters": [{"name": "zezo", "token": {"position": [8, 2], "image_url": "https://i.pinimg.com/originals/f1/77/53/f177537621e9225d22b87f3269afb901.jpg", "frame_url": "image/files/default_token_frame.png"}}, {"name": "g3", "token": {"position": [15, 4], "image_url": "https://starfinderwiki.com/mediawikisf/images/thumb/8/8d/Space_goblin.jpg/250px-Space_goblin.jpg", "frame_url": "image/files/default_token_frame.png"}}]}
-    ```
 
-* **load**
-<br>
-**aliases:** l
-<br>
 **parameters:** none
-<br>
-	**description:**
-	Loads the scenario from a json
-	<br>
-	Examples:  
-    ```
-    ?r.l {"name": "teste", "map": {"image_url": null, "offset": [0, 0], "square_size": 64}, "characters": [{"name": "zezo", "token": {"position": [8, 2], "image_url": "https://i.pinimg.com/originals/f1/77/53/f177537621e9225d22b87f3269afb901.jpg", "frame_url": "image/files/default_token_frame.png"}}, {"name": "g3", "token": {"position": [15, 4], "image_url": "https://starfinderwiki.com/mediawikisf/images/thumb/8/8d/Space_goblin.jpg/250px-Space_goblin.jpg", "frame_url": "image/files/default_token_frame.png"}}]}
-    ```
-    **response:** The loaded scenario
-    <br>
+
+**description:**
+
+Saves the scenario in json form to be loaded later
+
+Examples:  
+```
+?r.s
+?r.save
+```
+**response:** The json of the scenario
+
+Ex: 
+```json
+{"name": "teste", "map": {"image_url": null, "offset": [0, 0], "square_size": 64}, "characters": [{"name": "zezo", "token": {"position": [8, 2], "image_url": "https://i.pinimg.com/originals/f1/77/53/f177537621e9225d22b87f3269afb901.jpg", "frame_url": "image/files/default_token_frame.png"}}, {"name": "g3", "token": {"position": [15, 4], "image_url": "https://starfinderwiki.com/mediawikisf/images/thumb/8/8d/Space_goblin.jpg/250px-Space_goblin.jpg", "frame_url": "image/files/default_token_frame.png"}}]}
+```
+### load
+
+**aliases:** l
+
+**parameters:** none
+
+**description:**
+
+Loads the scenario from a json
+
+Examples:  
+```
+?r.l {"name": "teste", "map": {"image_url": null, "offset": [0, 0], "square_size": 64}, "characters": [{"name": "zezo", "token": {"position": [8, 2], "image_url": "https://i.pinimg.com/originals/f1/77/53/f177537621e9225d22b87f3269afb901.jpg", "frame_url": "image/files/default_token_frame.png"}}, {"name": "g3", "token": {"position": [15, 4], "image_url": "https://starfinderwiki.com/mediawikisf/images/thumb/8/8d/Space_goblin.jpg/250px-Space_goblin.jpg", "frame_url": "image/files/default_token_frame.png"}}]}
+```
+
+**response:** The loaded scenario
 
 * **add_character**
 <br>

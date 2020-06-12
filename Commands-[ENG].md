@@ -44,7 +44,7 @@ Examples:
 
 **response:** The map of the scenario. If only the name is passed, the default map is created
     
-![default_map](https://raw.githubusercontent.com/bruno963852/dtre/master/src/image/files/default_dungeon.png)
+![example02](https://raw.githubusercontent.com/bruno963852/dtre/master/img/screenshot_dtre_4.png)
     
 ### save
 **aliases:** s
@@ -83,88 +83,86 @@ Examples:
 
 **response:** The loaded scenario
 
-* **add_character**
-<br>
+![example03](https://raw.githubusercontent.com/bruno963852/dtre/master/img/screenshot_dtre_5.png)
+
+## Character Commands
+
+### add_character
 **aliases:** ac, addcharacter, addchar, add_char
-<br>
-**parameters:**
-<br>
-    * **name**: Name of the character
-    * **position_x**: position for the character token in the map on the x axis (from left)
-    * **position_y**: position for the character token in the map on the y axis (from top)
-    * **url**: url of the image to be used as token (The image will be resized and cropped to a circle and put in 
-    a frame)
-    * (Optional) **size_x**: the size in map squares of the token in the x axis (not supported yet, omit this parameter)
-    * (Optional) **size_y**: the size in map squares of the token in the y axis (not supported yet, omit this parameter)
-	
-	**description:**
-	Adds a character to the scenario
-	<br>
-    Examples:  
-    ```
-    ?r.ac goblin 3 4 https://starfinderwiki.com/mediawikisf/images/thumb/8/8d/Space_goblin.jpg/250px-Space_goblin.jpg
-    ```
-    **response:** The scenario with the added token
-    <br>
 
-* **remove_character**
-<br>
+**parameters:**
+* **name**: Name of the character
+* **position_x**: position for the character token in the map on the x axis (from left)
+* **position_y**: position for the character token in the map on the y axis (from top)
+* **url**: url of the image to be used as token (The image will be resized and cropped to a circle and put in 
+a frame)
+* (Optional) **size_x**: the size in map squares of the token in the x axis (not supported yet, omit this parameter)
+* (Optional) **size_y**: the size in map squares of the token in the y axis (not supported yet, omit this parameter)
+	
+**description:**
+
+Adds a character to the scenario
+
+Examples:  
+```
+?r.ac goblin 3 4 https://starfinderwiki.com/mediawikisf/images/thumb/8/8d/Space_goblin.jpg/250px-Space_goblin.jpg
+```
+
+**response:** The scenario with the added token
+
+![example05](https://raw.githubusercontent.com/bruno963852/dtre/master/img/screenshot_dtre_2.png)
+### remove_character
 **aliases:** rc, removecharacter, removechar, remove_char
-<br>
-**parameters:**
-<br>
-    * **name**: Name of the character
-	
-	**description:**
-	Removes a character from the scenario
-	<br>
-    Examples:
-    ```
-    ?r.rc goblin
-    ```
-    **response:** The scenario without the removed token
-    <br>
-    
-* **move_character**
-<br>
-**aliases:** m, mc, move_char, movecharacter, move
-<br>
-**parameters:**
-<br>
-    * **name**: Name of the character
-    * **movement**: the movement of the character as described in the command description
-	
-	**description:**
-	Moves a character <br>
-    The movement is defined by directions separated by spaces,
-    the directions can be the orthogonal (u = up, l = left, d = down, ur = righ) or
-    any combination of two orthogonal direction to for a diagonal (ex: ul for up-left)
-	<br>
-    Examples:
-    ```
-    ?r.m valkor l lu l lu l l
-    ```
-    **response:** The scenario with the token moved
-    <br>
 
-* **roll**
-<br>
-**aliases:** r
-<br>
 **parameters:**
-<br>
-    * **roll**: The dice roll in dice notation
-    * (Optional) **target**: The target value
+* **name**: Name of the character
+
+**description:**
+
+Removes a character from the scenario
+
+Examples:
+```
+?r.rc goblin
+```
+
+**response:** The scenario without the removed token
+    
+### move_character
+**aliases:** m, mc, move_char, movecharacter, move
+
+**parameters:**
+* **name**: Name of the character
+* **movement**: the movement of the character as described in the command description
 	
-	**description:**
-	Makes a dice roll indicated by the sent string in dice roll notation
-    xdy±z, where "x" is the quantity of dice, "y" is how many face the dice have
-    and you can add or subtract a modifier "z"
-	<br>
-    Examples:
-    ```
-    ?r.r 1d20+10 15
-    ?r.r 2d8+5
-    ```
-    **response:** The result of the roll, with all the details.
-    <br>
+**description:**
+Moves a character
+The movement is defined by directions separated by spaces,
+the directions can be the orthogonal (u = up, l = left, d = down, ur = righ) or
+any combination of two orthogonal direction to form a diagonal (ex: ul for up-left)
+
+Examples:
+```
+?r.m valkor l lu l lu l l
+```
+
+**response:** The scenario with the token moved
+
+[![example06](https://raw.githubusercontent.com/bruno963852/dtre/master/img/screenshot_dtre_3.png)
+
+## Dice Rolling Commands
+###roll
+**aliases:** r
+**parameters:**
+* **roll**: The dice roll in dice notation
+* (Optional) **target**: The target value
+
+**description:**
+Makes a dice roll indicated by the sent string in dice roll notation xdy±z, where "x" is the quantity of dice, "y" is how many faces the dice have and you can add or subtract a modifier "z"
+
+Examples:
+```
+?r.r 1d20+10 15
+?r.r 2d8+5
+```
+**response:** The result of the roll, with all the details.

@@ -1,16 +1,17 @@
 # Commands
 Here's a list with all the commands the bot responds.
-| Command          | Sintax                                                                                                               | Description                                                                                          |
-|------------------|----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
-| [rualive](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D/_edit#rualive)          | ?r.rualive                                                                                                           | Just a simple command to test if the bot is alive. If he bot is alive, it responds "Yes, I'm alive!" |
-| [create](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D/_edit#create)           | ?r.[create\|c] <name> [square_size=64] [url] [offset_x=0] [offset_y=0]                                               | Creates a scenario with the specified name                                                           |
-| [save](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D/_edit#save)             | ?r.[save\|s]                                                                                                         |                          Saves the scenario in json form to be loaded later                          |
-| [load](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D/_edit#load)             | ?r.[load\|l] <json_str>                                                                                              | Loads the scenario from a json                                                                       |
-| [add_character](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D/_edit#add_character)    | ?r.[add_character\|ac\|addcharacter\|addchar\|add_char] <name> <position_x> <position_y> [url] [size_x=1] [size_y=2] | Adds a character to the scenario                                                                     |
-| [remove_character](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D/_edit#remove_character) | ?r.[remove_character\|rc\|removecharacter\|removechar\|remove_char] <name>                                           | Removes a character from the scenario                                                                |
-| [move_character](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D/_edit#move_character)   | ?r.[move_character\|m\|mc\|move_char\|movecharacter\|move] <name> <movement>                                         | Moves a character                                                                                    |
-| [roll](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D/_edit#roll)             | ?r.[roll\|r] <roll> [target=0]                                                                                       | Makes a dice roll indicated by the sent string in dice roll notation                                 |
-| help             | ?r.help [command]                                                                                                    | Shows a general help or a specific help for one of the commands                                      |
+| Command          | Sintax                                                                                                                   | Description                                                                                                        |
+|------------------|--------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| rualive          | ?r.rualive                                                                                                               | Just a simple command to test if the bot is alive. If he bot is alive, it responds "Yes, I'm alive!"               |
+| create           | ?r.[create\|c\|C] <name> [square_size=64] [url] [offset_x=0] [offset_y=0]                                                | Creates a scenario with the specified name                                                                         |
+| save             | ?r.[save\|s\|S]                                                                                                          | Saves the scenario in json form to be loaded later. The json is posted in a dontpad url                            |
+| load             | ?r.[load\|l\|L] [dontpad_url]                                                                                            | Loads the scenario from a dontpad url. If no url specified, the engine loads from the default url for this channel |
+| load_json        | ?r.[load_json\|lj\|loadjson\|Lj] <json_str>                                                                              | Loads the scenario from a json                                                                                     |
+| add_character    | ?r.[add_character\|ac\|addcharacter\|addchar\|add_char\|Ac] <name> <position_x> <position_y> [url] [size_x=1] [size_y=2] | Adds a character to the scenario                                                                                   |
+| remove_character | ?r.[remove_character\|rc\|removecharacter\|removechar\|remove_char\|Rc] <name>                                           | Removes a character from the scenario                                                                              |
+| move_character   | ?r.[move_character\|m\|mc\|move_char\|movecharacter\|move] <name> <movement>                                             | Moves a character                                                                                                  |
+| roll             | ?r.[roll\|r\|R] <roll> [target=0]                                                                                        | Makes a dice roll indicated by the sent string in dice roll notation                                               |
+| help             | ?r.help [command]                                                                                                        | Shows a general help or a specific help for one of the commands                                                    |
 
 ## Misc Commands
 These are random commands about random things that the bot respond to
@@ -27,7 +28,7 @@ These are random commands about random things that the bot respond to
 ## Scenario Commands
 
 ### create
-**aliases:** c
+**aliases:** c, C
 
 **parameters:** 
 
@@ -58,7 +59,7 @@ Examples:
 ![example02](https://raw.githubusercontent.com/bruno963852/dtre/master/img/screenshot_dtre_4.png)
     
 ### save
-**aliases:** s
+**aliases:** s, S
 
 **parameters:** none
 
@@ -77,9 +78,9 @@ Ex:
 ```json
 {"name": "teste", "map": {"image_url": null, "offset": [0, 0], "square_size": 64}, "characters": [{"name": "zezo", "token": {"position": [8, 2], "image_url": "https://i.pinimg.com/originals/f1/77/53/f177537621e9225d22b87f3269afb901.jpg", "frame_url": "image/files/default_token_frame.png"}}, {"name": "g3", "token": {"position": [15, 4], "image_url": "https://starfinderwiki.com/mediawikisf/images/thumb/8/8d/Space_goblin.jpg/250px-Space_goblin.jpg", "frame_url": "image/files/default_token_frame.png"}}]}
 ```
-### load
+### load_json
 
-**aliases:** l
+**aliases:** lj, Lj
 
 **parameters:** none
 
@@ -96,10 +97,29 @@ Examples:
 
 ![example03](https://raw.githubusercontent.com/bruno963852/dtre/master/img/screenshot_dtre_5.png)
 
+### load
+
+**aliases:** l, L
+
+**parameters:** 
+* (Optional)**dontpad_url**: Dontpad url containing the json to be loaded
+
+**description:**
+
+Loads the scenario from a json
+
+Examples:  
+```
+?r.l http://dontpad.com/dtre_scenarios/720610147814211605/720610147814211608/
+?r.l
+```
+
+**response:** The loaded scenario
+
 ## Character Commands
 
 ### add_character
-**aliases:** ac, addcharacter, addchar, add_char
+**aliases:** ac, addcharacter, addchar, add_char, Ac
 
 **parameters:**
 * **name**: Name of the character
@@ -123,7 +143,7 @@ Examples:
 
 ![example05](https://raw.githubusercontent.com/bruno963852/dtre/master/img/screenshot_dtre_2.png)
 ### remove_character
-**aliases:** rc, removecharacter, removechar, remove_char
+**aliases:** rc, removecharacter, removechar, remove_char, Rc
 
 **parameters:**
 * **name**: Name of the character
@@ -140,7 +160,7 @@ Examples:
 **response:** The scenario without the removed token
     
 ### move_character
-**aliases:** m, mc, move_char, movecharacter, move
+**aliases:** m, mc, move_char, movecharacter, move, M
 
 **parameters:**
 * **name**: Name of the character
@@ -163,7 +183,7 @@ Examples:
 
 ## Dice Rolling Commands
 ###roll
-**aliases:** r
+**aliases:** r, R
 **parameters:**
 * **roll**: The dice roll in dice notation
 * (Optional) **target**: The target value

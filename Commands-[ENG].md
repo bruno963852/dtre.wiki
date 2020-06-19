@@ -127,8 +127,8 @@ Examples:
 * **position_y**: position for the character token in the map on the y axis (from top)
 * **url**: url of the image to be used as token (The image will be resized and cropped to a circle and put in 
 a frame)
-* (Optional) **size_x**: the size in map squares of the token in the x axis (not supported yet, omit this parameter)
-* (Optional) **size_y**: the size in map squares of the token in the y axis (not supported yet, omit this parameter)
+* (Optional) **size_x**: the size in map squares of the token in the x axis
+* (Optional) **size_y**: the size in map squares of the token in the y axis
 	
 **description:**
 

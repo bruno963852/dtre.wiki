@@ -243,7 +243,7 @@ Examples:
 **response:** If  the character was deleted successfully
 
 ## Dice Rolling Commands
-###roll
+### roll
 **aliases:** r, R
 **parameters:**
 * **roll**: The dice roll in dice notation
@@ -259,7 +259,7 @@ Examples:
 ```
 **response:** The result of the roll, with all the details.
 
-###roll_d20
+### roll_d20
 **aliases:** rd, rolld20, Rd
 **parameters:**
 * **mod**: The modifier of the roll
@@ -275,7 +275,7 @@ Examples:
 ```
 **response:** The result of the roll, with all the details.
 
-###roll_pathfinder
+### roll_pathfinder
 **aliases:** rp, rollpathfinder, Rp
 **parameters:**
 * **mod**: The modifier of the roll

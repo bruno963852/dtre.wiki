@@ -18,10 +18,16 @@ The bot responds to user commands on text channels. You can:
 * Add Tokens on the Scenario
 * Move Tokens
  
-To invoke a bot command, just use one of the prefixes bellow:
-* !dtre.
+To invoke a bot command, just use one of the prefixes bellow: 
+Obs: <Space> means the space character: " "
 * ?dtre.
-* !r.
 * ?r.
+* ?r<Space>
+* ?R<Space>
+* DTRE<Space>
+* dtre<Space>
+* Dtre<Space>
+* ?R.
+
 
 Go to the [Commands](https://github.com/bruno963852/dtre/wiki/Commands-%5BENG%5D) page for mor info.
